@@ -11,6 +11,12 @@ keywords = ["laravel", "settings", "configuration", "database"]
 categories = ["web-programming", "database", "config"]
 include = ["/src", "/database", "/build.rs", "/README.md", "/LICENSE", "/Cargo.toml"]
 
+# docs.rs builds the API docs with SQLite, since Laravel Rust's database feature needs a driver,
+# which applications choose.
+[package.metadata.docs.rs]
+all-features = true
+features = ["laravel-rust/database-sqlite"]
+
 [lib]
 name = "crenspire_settings"
 
