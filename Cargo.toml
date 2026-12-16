@@ -1,0 +1,24 @@
+[package]
+name = "crenspire-settings"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/crenspire/laravel-rust-settings"
+description = "Typed, database-backed settings groups for Laravel Rust, in the spirit of spatie/laravel-settings."
+readme = "README.md"
+keywords = ["laravel", "settings", "configuration", "database"]
+categories = ["web-programming", "database", "config"]
+include = ["/src", "/database", "/build.rs", "/README.md", "/LICENSE", "/Cargo.toml"]
+
+[lib]
+name = "crenspire_settings"
+
+[dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[dev-dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
