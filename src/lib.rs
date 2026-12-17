@@ -21,7 +21,7 @@
 //! })
 //! ```
 //!
-//! This crate targets Laravel Rust 0.3, a beta, and may break with framework releases.
+//! This crate targets Laravel Rust 0.4, a beta, and may break with framework releases.
 #![deny(missing_docs)]
 
 mod commands;
